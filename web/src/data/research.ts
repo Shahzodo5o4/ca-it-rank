@@ -34,5 +34,5 @@ const LOGOS = logoManifest as Record<string, string>;
 
 /** Lokal saqlangan logo (public/logos). Yo'q bo'lsa — null. */
 export function localLogo(rorId: string): string | null {
-  return LOGOS[rorId] ? `/${LOGOS[rorId]}` : null;
+  return LOGOS[rorId] ? `${import.meta.env.BASE_URL}${LOGOS[rorId]}` : null;
 }

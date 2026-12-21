@@ -1109,7 +1109,7 @@ function UniversityProfilePage() {
     try {
       setIsGeneratingPdf(true);
       setPdfError("");
-      const url = `/reports/${lang.toLowerCase()}/${uni.id}.pdf`;
+      const url = `${import.meta.env.BASE_URL}reports/${lang.toLowerCase()}/${uni.id}.pdf`;
       
       // Check if file exists by fetching headers
       const response = await fetch(url, { method: 'HEAD' });
@@ -1984,7 +1984,7 @@ function AnalyticsPage() {
 
   const downloadAnalyticsPdf = async () => {
     setPdfMsg("");
-    const url = `/reports/${lang.toLowerCase()}/analytics.pdf`;
+    const url = `${import.meta.env.BASE_URL}reports/${lang.toLowerCase()}/analytics.pdf`;
     try {
       const r = await fetch(url, { method: "HEAD" });
       if (!r.ok || !(r.headers.get("content-type") || "").includes("pdf")) throw new Error("missing");
