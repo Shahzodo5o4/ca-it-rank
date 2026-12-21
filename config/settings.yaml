@@ -1,0 +1,102 @@
+# CA-IT Rank — cycle settings
+# Machine-readable transcription of Nizom v5.1, chapters 2, 3, 5.
+# Changing any value here requires a calibration statement (Appendix 6).
+
+cycle:
+  id: "cycle-0"
+  label_uz: "Nol tsikl (texnik sinov)"
+  label_en: "Zero cycle (technical trial)"
+  reporting_year: 2025
+  # Publication indicators: reporting year + preceding four (five years total).
+  publication_period: {from: 2021, to: 2025}
+  # Patent and software indicators: three years (§Appendix 3, note 8).
+  short_period: {from: 2023, to: 2025}
+  publish_results: false        # Nizom, Appendix 1 table: zero cycle is NOT published
+  freeze_date: "2026-06-01"     # Nizom §25
+  preliminary_results_date: "2026-07-01"  # §46
+  publication_date: null        # §41 — not applicable to the zero cycle
+
+coverage:
+  # Nizom §6
+  countries: [UZ, KZ, KG, TJ, TM]   # 2026-09: Turkmaniston to'liq a'zo (yakuniy Nizom)
+  exclude_military: true        # §14 e)
+
+eligibility:
+  # Nizom §14 — all must hold
+  require_ror_id: true
+  require_ror_type: "education"
+  require_active_domain: true
+
+minimum_thresholds:
+  # Nizom §15, calibrated in Appendix 6 §2
+  min_ta: 5                     # active IT authors
+  min_pall: 10                  # IT publications in the period
+  min_active_years: 3           # years with >= 1 publication
+  min_it_share_pct: 10.0        # new in v5.1 — keeps medical/agrarian universities out
+
+ta_definition:
+  # Nizom §32 — the single per-capita denominator
+  min_works_per_author: 2       # "KAMIDA IKKITA nashr", calibrated in Appendix 6 §4
+  sensitivity_variants: [1, 2, 3]   # §44 — results recomputed for all three and published
+
+leagues:
+  # Nizom §16 as rewritten in v5.1: a single common league in Phase I.
+  mode: single
+  a_league_it_share_pct: null   # A/B categories are NOT applied in Phase I
+
+kref:
+  # Nizom §33
+  percentile: 95
+  percentile_method: linear     # linear interpolation
+  min_universities_for_percentile: 20   # a) n >= 20 -> p95
+  top_n_fallback: 3                     # b) n < 20  -> mean of top 3
+  min_league_size: 6                    # c) n < 6   -> deactivate and merge league
+  exclude_developing_participants: true  # d)
+  exclude_opt_out: true                  # d)
+
+activation:
+  # Nizom §36 — all four conditions must hold
+  min_coverage_share: 0.70      # a) >= 70% of the league has a computed value
+  # b) is the per-indicator kref_min in indicators.yaml
+  min_distinct_share: 0.50      # c) >= 50% of values differ from each other
+  min_league_size: 6            # d)
+
+weight_redistribution:
+  # Nizom §37
+  enabled: true
+  max_redistribution_factor: 2.0
+  # Composition protection: after redistribution, size-independent (share)
+  # indicators must keep at least this share of the pillar's weight.
+  min_share_indicator_fraction: 0.30
+  # If a pillar cannot satisfy the rule, its weight is reduced proportionally
+  # and the freed points go to the other pillars in proportion to their weights.
+  allow_cross_pillar_transfer: true
+
+ranking:
+  # Nizom §40 and the "O'RIN BERISH QOIDASI" box
+  assign_exact_ranks: true      # 2026-09: aniq o'rinlar e'lon qilinadi
+  groups: none                  # kvartil guruhlari ishlatilmaydi
+  within_group_order: alphabetical
+  # Universities whose score gap is smaller than their combined uncertainty
+  # are flagged "statistically indistinguishable".
+  flag_indistinguishable: true
+
+bsk:
+  # Nizom §24 — linkage quality coefficient
+  weights: {ror: 1.0, name: 0.7, claim: 0.4}
+  low_quality_threshold: 0.60   # below this the result carries a warning flag
+
+output:
+  license: "CC BY 4.0"          # §43
+  formats: [csv, json]
+  hash_algorithm: "sha256"      # §25
+  naming_rule_uz: >-
+    Natijalar «CA-IT Rank ochiq manba indeksi» sifatida e'lon qilinadi, hech qachon
+    «Markaziy Osiyoning eng yaxshi IT universitetlari» sifatida emas (§50, NOMLASH QOIDASI).
+
+sensitivity:
+  # Nizom §44 — methodology health, published every cycle
+  weight_perturbation_pct: 20
+  recompute_ta_variants: true
+  correlation_flag_threshold: 0.90
+  shift_period_by_years: 1

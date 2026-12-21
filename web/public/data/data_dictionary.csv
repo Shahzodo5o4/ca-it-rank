@@ -1,0 +1,23 @@
+﻿Dataset,Column,Description (UZ),Description (EN)
+rankings_dataset,Total Score,Umumiy ball (0–100),Total score (0–100)
+rankings_dataset,Country Rank,Mamlakat ichidagi o'rin,Rank within the country
+rankings_dataset,CI Low / CI High (95%),Umumiy ball uchun 95% ishonch oralig'i,95% confidence interval of the total score
+rankings_dataset,Pillar …,Ustun bo'yicha ball (ustun maksimaligacha),Pillar score (up to the pillar maximum)
+rankings_dataset,Ind N …,Indikator balli (indikator maksimaligacha),Indicator score (up to the indicator maximum)
+publications_dataset,YYYY Publications / Citations,Yil bo'yicha IT nashrlar va ularga iqtiboslar; yig'indisi jami qiymatga teng,Yearly IT works and citations; they sum to the totals
+raw_inputs,(bo'sh katak),Qiymat o'lchanmagan yoki manbada mavjud emas (reytingda 0 deb olinadi),Not measured or not available at the source (scored as 0)
+raw_inputs,TA,Faol IT mualliflar (2021–2025 da kamida 2 ta IT nashr),Active IT authors (at least 2 IT works in 2021–2025)
+raw_inputs,PALL,IT nashrlar soni (qaytarib olinganlar chiqarilgan),IT publications (retracted works excluded)
+raw_inputs,P1–P6,Nashr manbasi sifati guruhlari bo'yicha IT nashrlar (P1 — eng yuqori),IT works by venue quality band (P1 — highest)
+raw_inputs,C,IT nashrlarga iqtiboslar (o'z-o'zini iqtibos ayrilgan),Citations to IT works (self-citations excluded)
+raw_inputs,P_top10,Sohasida eng ko'p iqtibos olgan 10% ga kiruvchi nashrlar,Works in the top 10% most cited of their field
+raw_inputs,P_OA,Ochiq kirishdagi IT nashrlar,Open-access IT works
+raw_inputs,"P_total, R, D, U","Ilmiy halollik: barcha nashrlar, qaytarib olingan, indeksdan chiqarilgan manba, indekslanmagan manba","Integrity: all works, retracted, delisted venue, unindexed venue"
+raw_inputs,P_IND,Kompaniyalar bilan hammualliflikdagi nashrlar,Works co-authored with companies
+raw_inputs,A1–A3,Xalqaro talabalar musobaqalaridagi natijalar (daraja bo'yicha),International student competition results (by tier)
+raw_inputs,"P_MO, P_XOR, P_TOP","Mintaqaviy, xalqaro va jahondagi yetakchi 500 tashkilot bilan hamkorlikdagi nashrlar","Works with regional, international and global top-500 partners"
+raw_inputs,tls_grade … eduroam,Veb va tarmoq infratuzilmasi tekshiruvlari,Web and network infrastructure checks
+raw_inputs,ror_completeness … ror_in_affiliation,"Ochiq identifikatorlar: ROR yozuvi to'liqligi, ORCID, DOI va affiliatsiyada ROR ulushi","Open identifiers: ROR record completeness, ORCID, DOI and ROR-in-affiliation shares"
+linked_works,Linkage,"Nashr OTMga qanday bog'langan: ror — ROR orqali, name — nom orqali","How the work is linked: ror — via ROR, name — via name"
+addresses,Coordinates Approximate,"true — koordinata binoni emas, xarita yoki shahar markazini bildiradi",true — map or city centre rather than the building
+addresses,Source Type,official — rasmiy sayt; other — ochiq katalog,official — university website; other — public directory

@@ -1,0 +1,858 @@
+{
+ "02ar8gr68": {
+  "academic_staff": {
+   "value": 2180,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.knu.kg/ky/ru/archives/1170",
+   "checked": "2026-09-21"
+  }
+ },
+ "04frf8n21": {
+  "students": {
+   "value": 6131,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://manas.edu.kg/en/about_manas/ktmu_at_a_glance",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 376,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://manas.edu.kg/en/about_manas/ktmu_at_a_glance",
+   "checked": "2026-09-21"
+  }
+ },
+ "04rrs4x54": {
+  "it_programs": {
+   "value": 1,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://ucentralasia.org/faqs",
+   "checked": "2026-09-21"
+  }
+ },
+ "03x368n87": {
+  "students": {
+   "value": 7897,
+   "qualifier": "=",
+   "year": "2023",
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.kstu.kz/wp-content/uploads/2023/06/PROGRAMMA-RAZVITIYA-KARTU-imeni-ABYLKASA-SAGINOVA-na-2024-2029-gody_-09.10.24.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "04xy7xh64": {
+  "academic_staff": {
+   "value": 89,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://caa.edu.kz/",
+   "checked": "2026-09-21"
+  }
+ },
+ "02z81jf86": {
+  "students": {
+   "value": 9950,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://ksu.edu.kz/ru/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 564,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://ksu.edu.kz/ru/",
+   "checked": "2026-09-21"
+  }
+ },
+ "00rhgqg04": {
+  "students": {
+   "value": 5222,
+   "qualifier": "=",
+   "year": "2023/2024",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://backend.deqar.eu/reports/IQAA/247989_20240530_0421_%D0%98%D0%90%20AlmaU%202024.pdf",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 411,
+   "qualifier": "=",
+   "year": "2023/2024",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://backend.deqar.eu/reports/IQAA/247989_20240530_0421_%D0%98%D0%90%20AlmaU%202024.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "038mavt60": {
+  "students": {
+   "value": 11137,
+   "qualifier": "=",
+   "year": "2024/2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://amu.edu.kz/upload/iblock/143/143eca975125f0aeac74cacbd2919351.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "03mw9fr44": {
+  "students": {
+   "value": 2355,
+   "qualifier": "=",
+   "year": "2022/2023",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://backend.deqar.eu/reports/IQAA/224238_20230823_0619_%D0%9E%D1%82%D1%87%D0%B5%D1%82%20%D0%92%D0%AD%D0%93%20%D0%98%D0%90%20%D0%90%D0%A3%D0%9D%D0%B8%D0%93.pdf",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 116,
+   "qualifier": "=",
+   "year": "2022/2023",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://backend.deqar.eu/reports/IQAA/224238_20230823_0619_%D0%9E%D1%82%D1%87%D0%B5%D1%82%20%D0%92%D0%AD%D0%93%20%D0%98%D0%90%20%D0%90%D0%A3%D0%9D%D0%B8%D0%93.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "02xbhbx68": {
+  "academic_staff": {
+   "value": 571,
+   "qualifier": "=",
+   "year": "2023",
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.ektu.kz/files/PressCenter/%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BE_%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%92%D0%9A%D0%A2%D0%A3_2023_ru.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "02tvdnz86": {
+  "academic_staff": {
+   "value": 911,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://iaar.agency/storage/photos/shares/prog_accreditation_files/Dulaty_300425/Report_2_6.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "01pk2ck74": {
+  "academic_staff": {
+   "value": 158,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.kimep.kz/about/en/kimep-at-a-glance-foundations/",
+   "checked": "2026-09-21"
+  }
+ },
+ "00eq8hh49": {
+  "students": {
+   "value": 13926,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://buketov.edu.kz/ru/page/dates-facts",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 888,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://buketov.edu.kz/ru/page/dates-facts",
+   "checked": "2026-09-21"
+  }
+ },
+ "054r9x893": {
+  "academic_staff": {
+   "value": 204,
+   "qualifier": "=",
+   "year": "2024",
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.kaztbu.edu.kz/storage/strategy-development/3synoUDxpWu9EqUkmKkOqTOGUFpPi5SDFCthQjTF.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "0336rcx12": {
+  "academic_staff": {
+   "value": 504,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://korkyt.edu.kz/ru/",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 9,
+   "qualifier": "=",
+   "year": "2024/2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://korkyt.edu.kz/ru/page/73",
+   "checked": "2026-09-21"
+  }
+ },
+ "0242cby63": {
+  "students": {
+   "value": 20218,
+   "qualifier": "=",
+   "year": "2023",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://iaar.agency/storage/photos/shares/prog_accreditation_files/ENU_260523/Report_4.pdf",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 8,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://enu.kz/ru/page/education/educational-programs",
+   "checked": "2026-09-21"
+  }
+ },
+ "05xzaq362": {
+  "students": {
+   "value": 21440,
+   "qualifier": "=",
+   "year": "2024",
+   "sourceType": "official_site",
+   "sourceUrl": "https://auezov.edu.kz/eng/aboutuniversity/about-university/history",
+   "checked": "2026-09-21"
+  }
+ },
+ "0033gxm08": {
+  "students": {
+   "value": 6863,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://wku.edu.kz/images/2026/report-rektor2025-ru.pdf",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": "2023",
+   "sourceType": "official_site",
+   "sourceUrl": "https://wku.edu.kz/ru/ucheba/bakalavriat-23/perechen-bakalavriata",
+   "checked": "2026-09-21"
+  }
+ },
+ "04hasps36": {
+  "it_programs": {
+   "value": 9,
+   "qualifier": "=",
+   "year": "2026/2027",
+   "sourceType": "official_site",
+   "sourceUrl": "https://alt.edu.kz/en/admission/bachelor-degree/",
+   "checked": "2026-09-21"
+  }
+ },
+ "052bx8q98": {
+  "it_programs": {
+   "value": 1,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://nu.edu.kz/admissions/programs/",
+   "checked": "2026-09-21"
+  }
+ },
+ "024etxn40": {
+  "students": {
+   "value": 13077,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/fakty-i-cifry",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 814,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/fakty-i-cifry",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 6,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://kazatu.edu.kz/ru/page/obrazovatel-nye-programmy-bakalavriata",
+   "checked": "2026-09-21"
+  }
+ },
+ "00vj0q898": {
+  "students": {
+   "value": 7868,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://iaar.agency/storage/photos/shares/prog_accreditation_files/Amanjol_200625/2/Report_2_5.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "052q3p191": {
+  "students": {
+   "value": 6471,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://shakarim.university/storage/images/%D0%9E%D1%82%D1%87%D0%B5%D1%82%20%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%2025.12.2025-1766739594.pdf",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 316,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://shakarim.university/storage/images/%D0%9E%D1%82%D1%87%D0%B5%D1%82%20%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%2025.12.2025-1766739594.pdf",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://shakarim.university/ru/page/bakalavriat",
+   "checked": "2026-09-21"
+  }
+ },
+ "02s8x5a25": {
+  "it_programs": {
+   "value": 5,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://sdu.edu.kz/en/faculty-engineering/",
+   "checked": "2026-09-21"
+  }
+ },
+ "05jra0838": {
+  "academic_staff": {
+   "value": 384,
+   "qualifier": "=",
+   "year": "2024/2025",
+   "sourceType": "accreditation_report",
+   "sourceUrl": "https://iaar.agency/storage/photos/shares/prog_accreditation_files/Jurgenov_200625/Report_1_3.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "017wmdt28": {
+  "students": {
+   "value": 8968,
+   "qualifier": "=",
+   "year": "2024",
+   "sourceType": "official_site",
+   "sourceUrl": "https://tou.edu.kz/arm/storage/files/691da493e8f6c4.46120878.pdf",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 653,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://tou.edu.kz/arm/storage/files/691da493e8f6c4.46120878.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "03h8f2y52": {
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://wkatu.edu.kz/dajyndyk-baghyttary/",
+   "checked": "2026-09-21"
+  }
+ },
+ "05eq5hr59": {
+  "students": {
+   "value": 5218,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://zhetysu.edu.kz/about-zhetysu-university-named-after-ilyas-zhansugurov/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 281,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://zhetysu.edu.kz/about-zhetysu-university-named-after-ilyas-zhansugurov/",
+   "checked": "2026-09-21"
+  }
+ },
+ "04bccg972": {
+  "students": {
+   "value": 23658,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://tnu.tj/index.php/tj/80792/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 1379,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://tnu.tj/index.php/tj/80792/",
+   "checked": "2026-09-21"
+  }
+ },
+ "01c1kpg39": {
+  "academic_staff": {
+   "value": 608,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://web.ttu.tj/tj/pages/1",
+   "checked": "2026-09-21"
+  }
+ },
+ "00y792711": {
+  "it_programs": {
+   "value": 8,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tut.tj/ihtisosheoi-bakalavriat",
+   "checked": "2026-09-21"
+  }
+ },
+ "03tqe1x88": {
+  "academic_staff": {
+   "value": 312,
+   "qualifier": "=",
+   "year": "2024",
+   "sourceType": "news",
+   "sourceUrl": "https://uza.uz/oz/posts/andijon-qishloq-xojaligi-va-agrotexnologiyalar-instituti-tashkil-etilganiga-60-yil-boldi_662425",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 0,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "registry",
+   "sourceUrl": "https://my.uzbmb.uz/university-about-direction/371",
+   "checked": "2026-09-21"
+  }
+ },
+ "01p08rg37": {
+  "students": {
+   "value": 10454,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://astiedu.uz/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 424,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://astiedu.uz/",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://astiedu.uz/qualification/bachelor",
+   "checked": "2026-09-21"
+  }
+ },
+ "05k4xnj24": {
+  "students": {
+   "value": 19476,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://buxdu.uz/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 780,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://buxdu.uz/",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": "2025/2026",
+   "sourceType": "official_site",
+   "sourceUrl": "https://buxdu.uz/media/bakalavriat/bakalavr/2025_2026_buxduda_talim_granti_qayta_taqsimoti.pdf",
+   "checked": "2026-09-21"
+  }
+ },
+ "00x6wnm78": {
+  "it_programs": {
+   "value": 1,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://centralasian.uz/undergraduateprograms",
+   "checked": "2026-09-21"
+  }
+ },
+ "04vvwcn96": {
+  "it_programs": {
+   "value": 7,
+   "qualifier": "=",
+   "year": "2026/2027",
+   "sourceType": "official_site",
+   "sourceUrl": "https://fstu.uz/event/805",
+   "checked": "2026-09-21"
+  }
+ },
+ "0190ze463": {
+  "students": {
+   "value": 25103,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://fdu.uz/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 960,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://fdu.uz/",
+   "checked": "2026-09-21"
+  }
+ },
+ "0404f9j94": {
+  "students": {
+   "value": 14452,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://guldu.uz/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 475,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://guldu.uz/",
+   "checked": "2026-09-21"
+  }
+ },
+ "01f15r266": {
+  "it_programs": {
+   "value": 4,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://inha.uz/undergraduate/",
+   "checked": "2026-09-21"
+  }
+ },
+ "05ap1tw43": {
+  "students": {
+   "value": 15983,
+   "qualifier": "=",
+   "year": "2025/2026",
+   "sourceType": "official_site",
+   "sourceUrl": "https://jdpu.uz",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 675,
+   "qualifier": "=",
+   "year": "2025/2026",
+   "sourceType": "official_site",
+   "sourceUrl": "https://jdpu.uz",
+   "checked": "2026-09-21"
+  }
+ },
+ "04xs15c78": {
+  "academic_staff": {
+   "value": 814,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://kstu.uz",
+   "checked": "2026-09-21"
+  }
+ },
+ "0362r6n51": {
+  "academic_staff": {
+   "value": 759,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://kokandsu.uz",
+   "checked": "2026-09-21"
+  }
+ },
+ "011647w73": {
+  "students": {
+   "value": 34000,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://nuu.uz/en/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 1230,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://nuu.uz/en/",
+   "checked": "2026-09-21"
+  }
+ },
+ "035v3tr79": {
+  "it_programs": {
+   "value": 3,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://newuu.uz/en/undergraduate-program",
+   "checked": "2026-09-21"
+  }
+ },
+ "01y7t5s25": {
+  "students": {
+   "value": 8991,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://samgasi.uz",
+   "checked": "2026-09-21"
+  }
+ },
+ "0483fxt86": {
+  "students": {
+   "value": 13499,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://samdchti.uz",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 777,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://samdchti.uz",
+   "checked": "2026-09-21"
+  }
+ },
+ "02b6gy972": {
+  "students": {
+   "value": 12100,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://samdu.uz",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 825,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://samdu.uz",
+   "checked": "2026-09-21"
+  }
+ },
+ "018mf9d35": {
+  "students": {
+   "value": 9275,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tfi.uz/uz-Latn",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 421,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tfi.uz/uz-Latn",
+   "checked": "2026-09-21"
+  }
+ },
+ "00phht511": {
+  "students": {
+   "value": 8250,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://taqu.uz/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 701,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://taqu.uz/",
+   "checked": "2026-09-21"
+  }
+ },
+ "01s4mx151": {
+  "students": {
+   "value": 11055,
+   "qualifier": ">=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tiiame.uz/university/other/university_in_numbers",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 538,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tiiame.uz/university/other/university_in_numbers",
+   "checked": "2026-09-21"
+  }
+ },
+ "01kt71615": {
+  "students": {
+   "value": 8658,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://ttysi.uz/oz",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 364,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://ttysi.uz/oz",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 0,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://ttysi.uz/menu/educational-directions",
+   "checked": "2026-09-21"
+  }
+ },
+ "01x2s7885": {
+  "students": {
+   "value": 9826,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.tsul.uz/uz/about-university",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 482,
+   "qualifier": "=",
+   "year": "2025",
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.tsul.uz/uz/about-university",
+   "checked": "2026-09-21"
+  }
+ },
+ "05416zy49": {
+  "students": {
+   "value": 22114,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tersu.uz/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 850,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tersu.uz/",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 5,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://tersu.uz/struct/view/68",
+   "checked": "2026-09-21"
+  }
+ },
+ "042xrxv40": {
+  "students": {
+   "value": 2166,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://turin.uz/facts-and-figures/",
+   "checked": "2026-09-21"
+  },
+  "academic_staff": {
+   "value": 95,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://turin.uz/facts-and-figures/",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://turin.uz/undergraduate-bachelor/",
+   "checked": "2026-09-21"
+  }
+ },
+ "043dtk166": {
+  "students": {
+   "value": 5320,
+   "qualifier": ">=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.uwed.uz/uz/pages/about-1",
+   "checked": "2026-09-21"
+  }
+ },
+ "032vgar48": {
+  "students": {
+   "value": 7303,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.wiut.uz/",
+   "checked": "2026-09-21"
+  },
+  "it_programs": {
+   "value": 2,
+   "qualifier": "=",
+   "year": null,
+   "sourceType": "official_site",
+   "sourceUrl": "https://www.wiut.uz/",
+   "checked": "2026-09-21"
+  }
+ }
+}

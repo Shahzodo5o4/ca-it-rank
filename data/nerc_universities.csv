@@ -1,0 +1,133 @@
+nerc_name,ror_id,country,university,note
+# Crosswalk from the name a contest prints to a ROR identifier — Nizom §21, §24.
+#
+# NERC writes institutions two ways: the standings table uses a short code
+# before the colon ("AITU: jaujurek 3 bala"), the World Finalists page prints
+# the full name ("Astana IT University"). Both appear here and both map to the
+# same ROR id, so a result can be traced from either page.
+#
+# A row with an empty ror_id is a Central Asian institution we could not
+# identify with certainty. It is listed rather than dropped: if such a team
+# ever qualifies for A2, the collector must say so out loud instead of
+# silently scoring it zero. Indicator 9 rewards, so our gap must not become a
+# university's loss (§38, direction of error).
+#
+# linkage_type for every filled row is "name" (§24, 0.7): the contest names
+# the university itself, so no institutional claim under §22 is needed, but
+# the match is by name and not by identifier.
+Astana IT University,05jnvbc31,KZ,Astana IT University,World Finalists page
+AITU,05jnvbc31,KZ,Astana IT University,standings prefix
+Kazakh-British Technical University,01rn0fp76,KZ,Kazakh-British Technical University,World Finalists page
+Kazakh-British TU,01rn0fp76,KZ,Kazakh-British Technical University,standings prefix
+KBTU,01rn0fp76,KZ,Kazakh-British Technical University,standings prefix
+Nazarbayev University,052bx8q98,KZ,Nazarbayev University,World Finalists page
+Nazarbayev U,052bx8q98,KZ,Nazarbayev University,standings prefix
+NU,052bx8q98,KZ,Nazarbayev University,standings prefix
+Suleyman Demirel University,02s8x5a25,KZ,Suleyman Demirel University,World Finalists page
+SDU,02s8x5a25,KZ,Suleyman Demirel University,standings prefix
+American University - Central Asia,03vvzk644,KG,American University of Central Asia,World Finalists page
+AUCA,03vvzk644,KG,American University of Central Asia,standings prefix
+TSI AUCA,03vvzk644,KG,American University of Central Asia,standings prefix
+IITU,042dtza69,KZ,International Information Technologies University,standings prefix
+KazNU,03q0vrn42,KZ,Al-Farabi Kazakh National University,standings prefix
+Satbayev U,020cpsb96,KZ,Satbayev University,standings prefix
+KazNTU,020cpsb96,KZ,Satbayev University,former name of Satbayev University
+Eurasian NU,0242cby63,KZ,L. N. Gumilyov Eurasian National University,standings prefix
+Karaganda SU,00eq8hh49,KZ,Karaganda Buketov University,standings prefix
+Abai University,02bvvhn54,KZ,Abai Kazakh National Pedagogical University,standings prefix
+Akhmet Yassawi U,01gtvs751,KZ,Ahmet Yesevi University,standings prefix
+Narxoz U,0523w7v09,KZ,Narxoz University,standings prefix
+Semipalatinsk SU,052q3p191,KZ,Shakarim University,former name of Shakarim University
+Shakarim U,052q3p191,KZ,Shakarim University,standings prefix
+Zhubanov U,01mgaqp12,KZ,Aktobe Regional State University named after K.Zhubanov,standings prefix
+AIPET,020d95911,KZ,Almaty University of Power Engineering and Telecommunications,standings prefix
+CSUT&E,05czq7m38,KZ,Caspian University,standings prefix
+KazUTB,054r9x893,KZ,Kazakh Technology and Business University,standings prefix
+AIU,0053vmf39,KZ,Astana International University,standings prefix
+NUUz,011647w73,UZ,National University of Uzbekistan,standings prefix
+TUIT,05987a729,UZ,Tashkent University of Information Technology,standings prefix
+TUIT FB,05987a729,UZ,Tashkent University of Information Technology,§18 branch measured inside the parent
+TUIT Urgench Branch,05987a729,UZ,Tashkent University of Information Technology,§18 branch measured inside the parent
+TUITNB,05987a729,UZ,Tashkent University of Information Technology,§18 branch measured inside the parent
+SamTUIT,05987a729,UZ,Tashkent University of Information Technology,§18 branch measured inside the parent
+JBNUU,011647w73,UZ,National University of Uzbekistan,§18 Jizzakh branch measured inside the parent
+BukhSU,05k4xnj24,UZ,Bukhara State University,standings prefix
+Bukhara SU,05k4xnj24,UZ,Bukhara State University,standings prefix
+Namangan SU,00k8k8t47,UZ,Namangan State University,standings prefix
+NewUU,035v3tr79,UZ,New Uzbekistan University,standings prefix
+TIIAME,01s4mx151,UZ,Tashkent Institute of Irrigation and Agricultural Mechanization Engineers,standings prefix
+Westminster Internat,032vgar48,UZ,Westminster International University in Tashkent,standings prefix
+AndMII,05eze5936,UZ,Andijan Machine-building Institute,standings prefix
+UCA,04rrs4x54,KG,University of Central Asia,standings prefix
+KRSU,020qfzf72,KG,Kyrgyz-Russian Slavic University named after B.N. Yeltsin,standings prefix
+IAU,03kj11b67,KG,Ala-Too International University,standings prefix
+KSTU,01c9f4y89,KG,Kyrgyz State Technical University,standings prefix
+Kyrgyz STU,01c9f4y89,KG,Kyrgyz State Technical University,standings prefix
+KyrgyzTU,01c9f4y89,KG,Kyrgyz State Technical University,standings prefix
+Kyrgyz-Turkey Manas U,04frf8n21,KG,Kyrgyz-Türkish Manas Üniversity,standings prefix
+OshTU,009vyzb24,KG,Osh Technological University,standings prefix
+TajNU,04bccg972,TJ,Tajik National University,standings prefix
+Tajik TU,01c1kpg39,TJ,Tajik Technical University named after academic M.S.Osimi,standings prefix
+International IT University,042dtza69,KZ,International Information Technologies University,"World Finalists page. This row was missing from the first version of the crosswalk, which held only the standings prefix IITU. The two spellings share no word, so nothing matched, and a university with four World Finals appearances was reported as having none — the difference between four and five universities under §36."
+Westminster IU Tashkent,032vgar48,UZ,Westminster International University in Tashkent,standings prefix (second spelling)
+East Kazakhstan STU,02xbhbx68,KZ,D. Serikbayev East Kazakhstan State Technical University,standings prefix
+Amanzholov U,00vj0q898,KZ,Sarsen Amanzholov East Kazakhstan University,standings prefix
+Karaganda TU,03x368n87,KZ,Abylkas Saginov Karaganda Technical University,standings prefix
+Kostanay RU,02z81jf86,KZ,Akhmet Baitursynuly Kostanay Regional University,standings prefix
+Dulaty University,02tvdnz86,KZ,Dulaty University,standings prefix
+Korkyt Ata U,0336rcx12,KZ,Korkyt Ata Kyzylorda State University,standings prefix
+Kazakh SWTTU,00kc94n51,KZ,Kazakh National Women's Teacher Training University,standings prefix
+Fergana STU,04vvwcn96,UZ,Fergana State Technical University,standings prefix
+Russian-Tajik Slavonic U,00sk4kx55,TJ,Russian-Tajik Slavonic University,standings prefix
+RusTjkSlav,00sk4kx55,TJ,Russian-Tajik Slavonic University,standings prefix
+JalalabadSU,051jm0x83,KG,Jalalabad State University,standings prefix
+# Branch campuses of foreign universities sitting in the region. They compete
+# under a Central Asian city name but are not covered institutions under §6 and
+# §14 — the parent is registered abroad. Listed so they are classified rather
+# than left looking like an unresolved gap. A material share of the region's
+# competitive programming happens here and the ranking does not see it.
+MSU Tashkent,,--,,"out of scope: Tashkent branch of Moscow State University (Russia)"
+Cardiff U Kazakhstan,,--,,"out of scope: Kazakhstan branch of Cardiff University (United Kingdom)"
+Amity U Tashkent,,--,,"out of scope: Tashkent branch of Amity University (India)"
+ABU,00zgt9663,KZ,Alikhan Bokeikhan University,standings prefix
+Atyrau SU,05nmhtv58,KZ,Khalel Dosmukhamedov Atyrau University,standings prefix
+Atyrau U,05nmhtv58,KZ,Khalel Dosmukhamedov Atyrau University,standings prefix
+SamSU,02b6gy972,UZ,Samarkand State University named after Sharof Rashidov,standings prefix
+KGiAI,,--,,"out of scope: Kyrgyz-German Institute of Applied Informatics, Bishkek (no ROR)"
+Kyrgyz-German InAI,,--,,"out of scope: same institution as KGiAI"
+Pavlodar SU,017wmdt28,KZ,Toraighyrov University,standings prefix
+West Kazakhstan U,0033gxm08,KZ,Mahambet Otemiusly West Kazakhstan University,standings prefix
+Atyrau State U,05nmhtv58,KZ,Khalel Dosmukhamedov Atyrau University,standings prefix
+# Names outside the covered countries that the loose audit flags because
+# they share a word with a Central Asian institution. Classified once so
+# that a future run only ever reports a name nobody has looked at.
+Baku Higher Oil School,,--,,"out of scope: Azerbaijan"
+Central University,,--,,"out of scope: Russia"
+Financial U,,--,,"out of scope: Financial University under the Government of the Russian Federation"
+Free U of Tbilisi,,--,,"out of scope: Georgia"
+Free University of Tbilisi,,--,,"out of scope: Georgia"
+Kutaisi International U,,--,,"out of scope: Georgia"
+Kutaisi International University,,--,,"out of scope: Georgia"
+Moscow Aviation Institute,,--,,"out of scope: Russia"
+Moscow Institute of Physics and Technology,,--,,"out of scope: Russia"
+Moscow PSU,,--,,"out of scope: Russia"
+Moscow Polytech U,,--,,"out of scope: Russia"
+Moscow RUT,,--,,"out of scope: Russia"
+Moscow SU,,--,,"out of scope: Russia — not the Dushanbe branch"
+Moscow State University,,--,,"out of scope: Russia — not the Dushanbe branch"
+Moscow TU MIREA,,--,,"out of scope: Russia"
+Moscow Tech U MIREA,,--,,"out of scope: Russia"
+National Research Nuclear University MEPhI (Moscow Engineering Physics Institute),,--,,"out of scope: Russia"
+National Research University Higher School of Economics,,--,,"out of scope: Russia"
+National University of Science and Technology MISIS,,--,,"out of scope: Russia"
+National University of Science and Technology MISiS,,--,,"out of scope: Russia"
+North Caucasus FU,,--,,"out of scope: Russia"
+North-Eastern FU,,--,,"out of scope: Russia — Yakutsk"
+Russian Tech U MIREA,,--,,"out of scope: Russia"
+SPb SU of Economics,,--,,"out of scope: Russia"
+Skolkovo Institute of Science and Technology,,--,,"out of scope: Russia"
+South FU ICTIS,,--,,"out of scope: Russia — Rostov"
+South FU IMMCS,,--,,"out of scope: Russia — Rostov"
+South Ural SU,,--,,"out of scope: Russia — Chelyabinsk"
+St. Petersburg Campus of Higher School of Economics,,--,,"out of scope: Russia"
+St. Petersburg State University of Industrial Technologies and Design,,--,,"out of scope: Russia"

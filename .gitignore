@@ -1,0 +1,58 @@
+__pycache__/
+*.py[cod]
+out/*.duckdb
+out/*.duckdb.wal
+.pytest_cache/
+
+# Downloaded registers — large, versioned, and reproducible from their
+# published source. The manifest records url, licence, size and sha256, which
+# is what a third party needs; the bytes themselves do not belong in git.
+data/*ror-data*.zip
+data/*ror-data*.json
+
+# Node.js / Frontend build artifacts
+node_modules/
+web/node_modules/
+web/dist/
+web/.vite/
+*.log
+npm-debug.log*
+
+# Scratch/temp files
+*.py.bak
+dedup.py
+fix_all_crashes.py
+
+# Shaxsiy zaxira va vaqtinchalik fayllar
+web/scratch/
+*.zip.partial
+/ca_it_rank_source.zip
+/cycle.duckdb
+web/apply_fixes.py
+web/check_errors.cjs
+web/check_indicators.py
+web/fix_pages.py
+web/fix_ts_errors.py
+web/inspect_data.py
+web/inspect_uni.py
+web/restore_history.py
+
+# ── GitHub uchun qo'shildi (2026-12) ──────────────────────────────────
+# Uchinchi tomon manbalarining xom yuklamalari: hajmi katta, litsenziyasi
+# o'ziniki va rasmiy manzilidan qayta yuklab olinadi. data/registers_manifest.json
+# da har birining url, litsenziya, hajm va sha256 i qayd etilgan.
+data/retraction_watch.csv
+data/scimagojr_*.csv
+
+# Eski statik prototip (web/ bilan almashtirilgan)
+/site/
+/src/
+
+# Keshlar va zaxiralar
+cache/
+.cache/
+*.duckdb
+*.duckdb.wal
+/out/
+.env
+.env.*

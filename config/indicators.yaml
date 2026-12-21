@@ -1,0 +1,334 @@
+# CA-IT Rank — Phase I indicator definitions
+# Machine-readable transcription of Nizom v5.1, Appendix 3.
+# Every number here traces to a clause of the Nizom. Do not edit without a
+# calibration statement (Appendix 6 rule: "Kalibrlash bayonisiz parametr
+# o'zgartirish taqiqlanadi").
+
+meta:
+  nizom_version: "5.1"
+  phase: 1
+  appendix: 3
+  total_score: 100
+
+# ---------------------------------------------------------------------------
+# Pillars (ustunlar). Sum of max_score == 100 (Appendix 3, note 1).
+# ---------------------------------------------------------------------------
+pillars:
+  - id: I
+    max_score: 36
+    name_uz: "IT ilmiy mahsuldorligi va ta'siri"
+    name_en: "IT research productivity and impact"
+    tiebreak_order: 1        # Nizom §39 (1)
+  - id: II
+    max_score: 22
+    name_uz: "Ochiq ilm va ilmiy halollik"
+    name_en: "Open science and research integrity"
+    tiebreak_order: 2        # Nizom §39 (2)
+  - id: III
+    max_score: 14
+    name_uz: "Innovatsiya va talaba yutuqlari"
+    name_en: "Innovation and student achievement"
+    tiebreak_order: 4
+  - id: IV
+    max_score: 16
+    name_uz: "Mintaqaviy va xalqaro integratsiya"
+    name_en: "Regional and international integration"
+    tiebreak_order: 3        # Nizom §39 (3)
+  - id: V
+    max_score: 12
+    name_uz: "Raqamli yetuklik va ochiq identifikatorlar"
+    name_en: "Digital maturity and open identifiers"
+    tiebreak_order: 5
+
+# ---------------------------------------------------------------------------
+# Uncertainty model (Nizom §40, table "Indikator turi / Nisbiy standart og'ish")
+# rel_sd is multiplied by (1 / BSK) when bsk_scaled is true.
+# ---------------------------------------------------------------------------
+uncertainty:
+  by_kind:
+    share:        {rel_sd: 0.02, bsk_scaled: true}
+    balanced_share: {rel_sd: 0.02, bsk_scaled: true}
+    ratio_ta:     {rel_sd: 0.04, bsk_scaled: true}
+    absolute:     {rel_sd: 0.06, bsk_scaled: false}
+    criteria_sum: {rel_sd: 0.02, bsk_scaled: false}
+  monte_carlo_iterations: 1000
+  random_seed: 20260101      # fixed for reproducibility (Nizom §29, §43)
+
+# ---------------------------------------------------------------------------
+# Indicators
+#
+# kind:
+#   ratio_ta     — denominator is TA (Nizom §32); depends on size of faculty
+#   share        — percentage of PALL; independent of size and of TA
+#   absolute     — raw count, not normalised
+#   criteria_sum — externally verifiable checklist, max 100
+#
+# log_transform: true means K is ln(1 + x) of the underlying quantity
+#   (Nizom §35 — applies to indicators 1, 2, 8 only).
+#
+# activation.kref_min — per-indicator minimum from Appendix 3, last column;
+#   condition (b) of Nizom §36. The other three conditions (a, c, d) are
+#   global and live in settings.yaml.
+# ---------------------------------------------------------------------------
+indicators:
+
+  # ---------------- Pillar I — 36 ----------------
+  - id: 1
+    pillar: I
+    max_score: 10
+    kind: ratio_ta
+    log_transform: true
+    period_years: 5
+    name_uz: "IT ilmiy nashrlarining sifat bo'yicha vaznlangan mahsuldorligi"
+    name_en: "Quality-weighted IT publication productivity"
+    formula: "K1 = ln(1 + (10*P1 + 7*P2 + 5*P3 + 3*P4 + 2*P5 + 1*P6) / TA)"
+    inputs: [P1, P2, P3, P4, P5, P6, TA]
+    coefficients: {P1: 10, P2: 7, P3: 5, P4: 3, P5: 2, P6: 1}
+    input_notes:
+      P1: "Top 1% most-cited in own field x publication year"
+      P2: "Top 2-10% most-cited (Keyingi 9%)"
+      P3: "Q1 journal articles"
+      P4: "Q2"
+      P5: "Q3"
+      P6: "Q4"
+    rules:
+      - "A paper is counted only in its highest category."
+      - "Publications on the §23 exclusion list are removed."
+    sources: [openalex, crossref, scimago]
+    activation: {kref_min: 0.6931472, kref_min_expr: "ln(1 + 1.0)", status: provisional}
+
+  - id: 2
+    pillar: I
+    max_score: 10
+    kind: ratio_ta
+    log_transform: true
+    period_years: 5
+    name_uz: "IT nashrlarining iqtiboslanishi"
+    name_en: "Citations to IT publications"
+    formula: "K2 = ln(1 + C / TA)"
+    inputs: [C, TA]
+    coefficients: {C: 1}
+    input_notes:
+      C: "Citations received by reporting-period IT publications as of end of reporting year"
+    rules:
+      - "Self-citations from the university's own affiliation are excluded."
+      - "Citations from §23-excluded sources are excluded."
+      - "h-index is deliberately not a separate indicator (redundant, §44)."
+    sources: [openalex]
+    activation: {kref_min: 0.6931472, kref_min_expr: "ln(1 + 1.0)", status: provisional}
+
+  - id: 3
+    pillar: I
+    max_score: 9
+    kind: share
+    log_transform: false
+    period_years: 5
+    name_uz: "Yuqori ta'sirli nashrlar ulushi — PP(top 10 %)"
+    name_en: "Share of highly cited publications — PP(top 10%)"
+    formula: "K3 = 100 * P_top10 / PALL"
+    inputs: [P_top10, PALL]
+    coefficients: {}
+    sources: [openalex]
+    activation: {kref_min: 2.0, status: provisional}
+
+  - id: 4
+    pillar: I
+    max_score: 7
+    kind: ratio_ta
+    log_transform: true
+    period_years: 5
+    name_uz: "Umumiy IT ilmiy nashrlar mahsuldorligi"
+    name_en: "Overall IT publication productivity"
+    formula: "K4 = ln(1 + PALL / TA)"
+    inputs: [PALL, TA]
+    coefficients: {PALL: 1}
+    input_notes:
+      PALL: "Total IT publications in the reporting period"
+    sources: [openalex]
+    activation: {kref_min: 0.05, status: provisional}
+
+  # ---------------- Pillar II — 22 ----------------
+  - id: 5
+    pillar: II
+    max_score: 10
+    kind: share
+    log_transform: false
+    period_years: 5
+    name_uz: "IT nashrlarining ochiq kirishdagi ulushi"
+    name_en: "Open access share of IT publications"
+    formula: "K5 = 100 * P_OA / PALL"
+    inputs: [P_OA, PALL]
+    coefficients: {}
+    rules:
+      - "P_OA counts an open-access paper only when its venue is indexed by DOAJ, Scimago/Scopus or DBLP — the same indexing test as indicator 6. Open access in an unindexed venue is not rewarded."
+    sources: [openalex, unpaywall, doaj]
+    activation: {kref_min: 9.0, status: confirmed, measured_p95: 88.6}
+
+  - id: 6
+    pillar: II
+    max_score: 12
+    kind: share
+    log_transform: false
+    period_years: 5
+    name_uz: "Ilmiy halollik indeksi"
+    name_en: "Research integrity index"
+    formula: "K6 = 100 - min(100, 100 * (3*R + 2*D + U) / P_total)"
+    inputs: [R, D, U, P_total]
+    coefficients: {R: 3, D: 2, U: 1}
+    input_notes:
+      R: "Formally retracted articles"
+      D: "Articles in delisted / discontinued sources"
+      U: "Articles in sources indexed by none of DOAJ, Scimago, DBLP"
+      P_total: "All IT publications BEFORE §23 exclusions"
+    rules:
+      - "Higher is better; the inversion is built into the formula (§34)."
+      - "Q4 journals are not treated as problematic — already down-weighted in indicator 1."
+    sources: [crossref, retraction_watch, doaj, scimago, dblp]
+    activation: {always_active: true, reason: "share form, always computable"}
+
+  # ---------------- Pillar III — 14 ----------------
+  - id: 7
+    pillar: III
+    max_score: 7
+    kind: share
+    log_transform: false
+    period_years: 3
+    name_uz: "Sanoat va IT kompaniyalari bilan hammualliflik"
+    name_en: "Industry and IT company co-authorship"
+    formula: "K7 = 100 * P_IND / PALL"
+    inputs: [P_IND, PALL]
+    coefficients: {}
+    input_notes:
+      P_IND: "IT publications co-authored with industry/business organisations (type: company)"
+    rules:
+      - "Based on OpenAlex authorship affiliations where type is 'company'"
+    sources: [openalex]
+    activation: {kref_min: 2.0, status: provisional}
+
+  - id: 8
+    pillar: III
+    max_score: 7
+    kind: absolute
+    log_transform: true
+    period_years: 5
+    name_uz: "Talabalarning xalqaro musobaqa natijalari"
+    name_en: "Student results in international competitions"
+    formula: "K8 = ln(1 + 9*A1 + 5*A2 + 3*A3)"
+    inputs: [A1, A2, A3]
+    coefficients: {A1: 9, A2: 5, A3: 3}
+    input_notes:
+      A1: "Teams that competed in the ICPC World Finals"
+      A2: "Teams that competed in the ICPC Regional Finals (NEF)"
+      A3: "Teams in the global top 500 of the CTFtime annual team rating"
+    rules:
+      - "ABSOLUTE indicator — team slots are capped, so it is not proportional to size."
+      - "Codeforces and Kaggle were removed: the organisation field is user-entered and unverified."
+    sources: [icpc_global, ctftime]
+    activation:
+      always_active: true
+      kref_min: 1.39
+      status: provisional
+      extra:
+        min_universities_with_positive: 5
+        expr: "at least 5 universities with A1 + A2 > 0"
+
+  # ---------------- Pillar IV — 16 ----------------
+  - id: 9
+    pillar: IV
+    max_score: 7
+    kind: balanced_share
+    log_transform: false
+    period_years: 5
+    name_uz: "Mintaqaviy ilmiy hamkorlik"
+    name_en: "Regional research collaboration"
+    formula: "K9 = ln(1 + P_MO) * 100 * P_MO / PALL"
+    inputs: [P_MO, PALL]
+    coefficients: {}
+    input_notes:
+      P_MO: "IT publications co-authored with an organisation in another Central Asian country"
+    rules:
+      - "Weighted above international collaboration — this is what distinguishes CA-IT Rank from global rankings."
+    sources: [openalex]
+    activation: {kref_min: 2.0, status: confirmed, measured_p95: 8.1}
+
+  - id: 10
+    pillar: IV
+    max_score: 5
+    kind: balanced_share
+    log_transform: false
+    period_years: 5
+    name_uz: "Xalqaro ilmiy hamkorlik"
+    name_en: "International research collaboration"
+    formula: "K10 = ln(1 + P_XOR) * 100 * P_XOR / PALL"
+    inputs: [P_XOR, PALL]
+    coefficients: {}
+    input_notes:
+      P_XOR: "IT publications co-authored with an organisation outside Central Asia"
+    rules:
+      - "A publication counting in both 9 and 10 is counted in both."
+    sources: [openalex]
+    activation: {kref_min: 5.0, status: confirmed, measured_p95: 69.8}
+
+  - id: 11
+    pillar: IV
+    max_score: 4
+    kind: balanced_share
+    log_transform: false
+    period_years: 5
+    name_uz: "Yetakchi ilmiy tashkilotlar bilan hamkorlik"
+    name_en: "Collaboration with leading research organisations"
+    formula: "K11 = ln(1 + P_TOP) * 100 * P_TOP / PALL"
+    inputs: [P_TOP, PALL]
+    coefficients: {}
+    input_notes:
+      P_TOP: "IT publications co-authored with a global top-500 organisation by OpenAlex cited_by_count"
+    rules:
+      - "OpenAlex's own metric is used instead of THE/QS/ARWU lists — fully reproducible, no third-party terms."
+      - "The TOP-500 list is published at the start of the cycle."
+    sources: [openalex]
+    activation: {kref_min: 1.0, status: provisional}
+
+  # ---------------- Pillar V — 11 ----------------
+  - id: 12
+    pillar: V
+    max_score: 7
+    kind: criteria_sum
+    log_transform: false
+    period_years: 0            # state as of the freeze date
+    name_uz: "Tarmoq va veb-infratuzilma yetukligi"
+    name_en: "Network and web infrastructure maturity"
+    formula: "K12 = sum of externally verifiable criteria, max 100"
+    inputs: [email_security, ipv6, tls_grade, dnssec, security_headers, open_repository]
+    criteria:
+      email_security:   {points: 25, check: "MX records, SPF (v=spf1), and DMARC (v=DMARC1) configured on the official domain"}
+      ipv6:             {points: 15, check: "AAAA record on the official domain"}
+      tls_grade:        {points: 20, check: "TLS configuration grade A or A+"}
+      dnssec:           {points: 15, check: "DNSSEC enabled on the official domain"}
+      security_headers: {points: 10, check: "HSTS plus CSP and X-Content-Type-Options"}  # 2026-09-16: was 9 (criteria summed to 99); aligned with webscan.CRITERIA_POINTS so the six criteria total 100
+      open_repository:  {points: 15, check: "institutional repository or OAI-PMH endpoint in OpenDOAR / ROAR"}
+    rules:
+      - "All 100 points are measured from outside; nothing is requested from the university."
+      - "NREN membership is deliberately not a criterion."
+    sources: [dns_tls_scan, opendoar, roar]
+    activation: {always_active: true}
+
+  - id: 13
+    pillar: V
+    max_score: 5
+    kind: criteria_sum
+    log_transform: false
+    period_years: 0
+    name_uz: "Ochiq identifikatorlar va ma'lumot tayyorligi"
+    name_en: "Open identifiers and data readiness"
+    formula: "K13 = sum of criteria, max 100"
+    inputs: [ror_completeness, orcid_share, doi_share, ror_in_affiliation]
+    criteria:
+      ror_completeness:   {points: 25, check: "completeness of the ROR record (name variants, domain, type, geo)", proportional: true}
+      orcid_share:        {points: 30, check: "share of IT authors linked to an ORCID (via OpenAlex)", proportional: true}
+      doi_share:          {points: 20, check: "share of IT publications with a DOI", proportional: true}
+      ror_in_affiliation: {points: 25, check: "share of IT publications carrying the ROR ID in the affiliation", proportional: true}
+    rules:
+      - "Directly incentivises the technical preconditions for Phase II (§61)."
+      - "Higher K13 narrows the confidence interval of every other indicator (§24, §40)."
+    sources: [ror_api, openalex, crossref]
+    activation: {always_active: true}

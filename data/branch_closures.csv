@@ -1,0 +1,18 @@
+ror_id,until_year,source
+# Yopilgan filiallar va ularning oxirgi faoliyat yili.
+#
+# Nima uchun bu fayl qo'lda yuritiladi: ROR yopilgan yozuvni "inactive" deb
+# belgilaydi, lekin yopilish YILINI ishonchli saqlamaydi. Yilni taxmin qilish
+# haqiqiy nashrlarni jimgina o'chirib yuborardi, shuning uchun yil faqat
+# hujjatlashtirilgan manba asosida kiritiladi.
+#
+# Yil ko'rsatilmasa — chegara qo'llanilmaydi va filialning butun mahsuloti
+# hisobga olinadi. Bu universitet foydasiga xato bo'lib, ataylab shunday
+# tanlangan va hisobotda qayd etiladi.
+#
+# Har bir qator 43-bandga muvofiq ochiq ma'lumotlar paketi bilan e'lon
+# qilinadi, shuning uchun manba tekshirilishi mumkin bo'lishi shart:
+# vazirlik buyrug'i raqami, universitet rasmiy ma'lumoti yoki huquqiy hujjat.
+#
+# Namuna (izohni olib tashlab to'ldiring):
+# https://ror.org/XXXXXXXXX,2023,"Vazirlik buyrug'i 2023-114"

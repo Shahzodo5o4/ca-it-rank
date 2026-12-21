@@ -1,0 +1,11 @@
+[
+  {
+    "file": "retraction_watch.csv",
+    "url": "https://api.labs.crossref.org/data/retractionwatch?{contact_email}",
+    "licence": "CC0",
+    "bytes": 65722306,
+    "sha256": "ef9bf41c3bfde36cb671596ce47925a46266e9bd61f079f87e57859a11fb16d1",
+    "fetched_at": "2026-08-10T09:44:43.521829+00:00",
+    "certificate_verified": true
+  }
+]

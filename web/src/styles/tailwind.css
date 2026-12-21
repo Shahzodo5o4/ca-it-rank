@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+
+/* Histogram hover performance optimization */
+.histogram-chart-wrapper:has(.histogram-cell:hover) .histogram-cell {
+  opacity: 0.3;
+  transition: opacity 0.2s;
+}
+.histogram-chart-wrapper .histogram-cell:hover {
+  opacity: 1 !important;
+}

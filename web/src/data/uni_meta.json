@@ -1,0 +1,1059 @@
+{
+  "04rrs4x54": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 2000,
+    "wikidata_id": "Q687110",
+    "domain": "ucentralasia.org",
+    "logo": "https://www.google.com/s2/favicons?domain=ucentralasia.org&sz=128"
+  },
+  "035v3tr79": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 2021,
+    "wikidata_id": "",
+    "domain": "newuu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=newuu.uz&sz=128"
+  },
+  "052bx8q98": {
+    "city": "Astana",
+    "lat": 51.1801,
+    "lng": 71.44598,
+    "founded": 2010,
+    "wikidata_id": "Q2783344",
+    "domain": "nu.edu.kz",
+    "students": 7089,
+    "logo": "https://www.google.com/s2/favicons?domain=nu.edu.kz&sz=128"
+  },
+  "032vgar48": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 2002,
+    "wikidata_id": "Q1552065",
+    "domain": "wiut.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=wiut.uz&sz=128"
+  },
+  "011647w73": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1918,
+    "wikidata_id": "Q651133",
+    "domain": "nuu.uz",
+    "students": 11000,
+    "logo": "https://www.google.com/s2/favicons?domain=nuu.uz&sz=128"
+  },
+  "00x6wnm78": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 2019,
+    "wikidata_id": "Q106485444",
+    "domain": "centralasian.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=centralasian.uz&sz=128"
+  },
+  "03mw9fr44": {
+    "city": "Atyrau",
+    "lat": 47.11667,
+    "lng": 51.88333,
+    "founded": 1959,
+    "wikidata_id": "Q4072317",
+    "domain": "atrmgu.kz",
+    "students": 3900,
+    "logo": "https://www.google.com/s2/favicons?domain=atrmgu.kz&sz=128"
+  },
+  "040em2e23": {
+    "city": "Dushanbe",
+    "lat": 38.53575,
+    "lng": 68.77905,
+    "founded": 1951,
+    "wikidata_id": "Q2036624",
+    "domain": "amit.tj",
+    "logo": "https://www.google.com/s2/favicons?domain=amit.tj&sz=128"
+  },
+  "01rn0fp76": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 2001,
+    "wikidata_id": "Q1734762",
+    "domain": "kbtu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=kbtu.kz&sz=128"
+  },
+  "0523w7v09": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1963,
+    "wikidata_id": "Q1046493",
+    "domain": "narxoz.edu.kz",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Narxoz%20University%20logo%202020.svg",
+    "students": 7000
+  },
+  "042dtza69": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 2009,
+    "wikidata_id": "Q4288591",
+    "domain": "iitu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=iitu.kz&sz=128"
+  },
+  "01rvqzw67": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1992,
+    "wikidata_id": "",
+    "domain": "uib.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=uib.kz&sz=128"
+  },
+  "042xrxv40": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 2009,
+    "wikidata_id": "",
+    "domain": "polito.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=polito.uz&sz=128"
+  },
+  "03q0vrn42": {
+    "city": "Almaty",
+    "lat": 43.25249,
+    "lng": 76.9115,
+    "founded": 1934,
+    "wikidata_id": "Q427677",
+    "domain": "farabi.university",
+    "students": 20000,
+    "faculty": 2000,
+    "logo": "https://www.google.com/s2/favicons?domain=farabi.university&sz=128"
+  },
+  "020cpsb96": {
+    "city": "Almaty",
+    "lat": 43.25249,
+    "lng": 76.9115,
+    "founded": 1934,
+    "wikidata_id": "Q1513804",
+    "domain": "satbayev.university",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Satbayev%20University.jpg",
+    "students": 15000
+  },
+  "0242cby63": {
+    "city": "Astana",
+    "lat": 51.1801,
+    "lng": 71.44598,
+    "founded": 1996,
+    "wikidata_id": "Q127745",
+    "domain": "enu.kz",
+    "students": 11300,
+    "faculty": 1678,
+    "logo": "https://www.google.com/s2/favicons?domain=enu.kz&sz=128"
+  },
+  "04frf8n21": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1995,
+    "wikidata_id": "Q52669993",
+    "domain": "manas.edu.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=manas.edu.kg&sz=128"
+  },
+  "01s4mx151": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1923,
+    "wikidata_id": "Q17372833",
+    "domain": "tiiame.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tiiame.uz&sz=128"
+  },
+  "00xn7zn29": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1997,
+    "wikidata_id": "",
+    "domain": "kau.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=kau.kz&sz=128"
+  },
+  "04bccg972": {
+    "city": "Dushanbe",
+    "lat": 38.53575,
+    "lng": 68.77905,
+    "founded": 1947,
+    "wikidata_id": "Q1528756",
+    "domain": "tnu.tj",
+    "students": 22329,
+    "logo": "https://www.google.com/s2/favicons?domain=tnu.tj&sz=128"
+  },
+  "054r9x893": {
+    "city": "Astana",
+    "lat": 51.1801,
+    "lng": 71.44598,
+    "founded": 2004,
+    "wikidata_id": "",
+    "domain": "kaztbu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=kaztbu.edu.kz&sz=128"
+  },
+  "02s8x5a25": {
+    "city": "Almaty",
+    "lat": 43.25249,
+    "lng": 76.9115,
+    "founded": 1996,
+    "wikidata_id": "Q2370088",
+    "domain": "sdu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=sdu.edu.kz&sz=128"
+  },
+  "029t9db68": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1931,
+    "wikidata_id": "Q2428356",
+    "domain": "tsue.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tsue.uz&sz=128"
+  },
+  "00rhgqg04": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1988,
+    "wikidata_id": "Q4738004",
+    "domain": "almau.edu.kz",
+    "students": 3400,
+    "logo": "https://www.google.com/s2/favicons?domain=almau.edu.kz&sz=128"
+  },
+  "020d95911": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1975,
+    "wikidata_id": "Q4062778",
+    "domain": "aipet.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=aipet.kz&sz=128"
+  },
+  "051g1n833": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1935,
+    "wikidata_id": "Q25522033",
+    "domain": "tdpu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tdpu.uz&sz=128"
+  },
+  "00y792711": {
+    "city": "Dushanbe",
+    "lat": 38.53575,
+    "lng": 68.77905,
+    "founded": 1990,
+    "wikidata_id": "Q4449709",
+    "domain": "tut.tj",
+    "logo": "https://www.google.com/s2/favicons?domain=tut.tj&sz=128"
+  },
+  "035shw784": {
+    "city": "Turkestan",
+    "lat": 43.29458,
+    "lng": 68.25685,
+    "founded": 2019,
+    "wikidata_id": "",
+    "domain": "iuth.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=iuth.edu.kz&sz=128"
+  },
+  "01c9f4y89": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1954,
+    "wikidata_id": "Q6452356",
+    "domain": "kstu.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=kstu.kg&sz=128"
+  },
+  "01pk2ck74": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1992,
+    "wikidata_id": "Q1046224",
+    "domain": "kimep.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=kimep.kz&sz=128"
+  },
+  "01p08rg37": {
+    "city": "Andijan",
+    "lat": 40.78206,
+    "lng": 72.34424,
+    "founded": 2025,
+    "wikidata_id": "",
+    "domain": "web.astiedu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=web.astiedu.uz&sz=128"
+  },
+  "0593kfr97": {
+    "city": "Urgench",
+    "lat": 41.55339,
+    "lng": 60.62057,
+    "founded": 1992,
+    "wikidata_id": "Q15924726",
+    "domain": "urdu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=urdu.uz&sz=128"
+  },
+  "02b6gy972": {
+    "city": "Samarkand",
+    "lat": 39.65417,
+    "lng": 66.95972,
+    "founded": 1927,
+    "wikidata_id": "Q4406337",
+    "domain": "samdu.uz",
+    "students": 6000,
+    "logo": "https://www.google.com/s2/favicons?domain=samdu.uz&sz=128"
+  },
+  "01xeb1c73": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1957,
+    "wikidata_id": "Q2399553",
+    "domain": "atu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=atu.edu.kz&sz=128"
+  },
+  "0336rcx12": {
+    "city": "Kyzylorda",
+    "lat": 44.85278,
+    "lng": 65.50917,
+    "founded": 1998,
+    "wikidata_id": "Q16434809",
+    "domain": "korkyt.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=korkyt.edu.kz&sz=128"
+  },
+  "038mavt60": {
+    "city": "Astana",
+    "lat": 51.1801,
+    "lng": 71.44598,
+    "founded": 1964,
+    "wikidata_id": "Q4287774",
+    "domain": "amu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=amu.kz&sz=128"
+  },
+  "04hasps36": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1931,
+    "wikidata_id": "",
+    "domain": "alt.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=alt.edu.kz&sz=128"
+  },
+  "04xs15c78": {
+    "city": "Qarshi",
+    "lat": 38.86056,
+    "lng": 65.78905,
+    "founded": 1995,
+    "wikidata_id": "Q25528138",
+    "domain": "kstu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=kstu.uz&sz=128"
+  },
+  "01mgaqp12": {
+    "city": "Aktobe",
+    "lat": 50.27969,
+    "lng": 57.20718,
+    "founded": 1966,
+    "wikidata_id": "Q25502201",
+    "domain": "zhubanov.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=zhubanov.edu.kz&sz=128"
+  },
+  "025hwk980": {
+    "city": "Shymkent",
+    "lat": 42.3,
+    "lng": 69.6,
+    "founded": 1979,
+    "wikidata_id": "Q30294517",
+    "domain": "ukma.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ukma.kz&sz=128"
+  },
+  "02bvwpb24": {
+    "city": "Kokshetau",
+    "lat": 53.28333,
+    "lng": 69.4,
+    "founded": 1996,
+    "wikidata_id": "Q4227527",
+    "domain": "kgu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=kgu.kz&sz=128"
+  },
+  "05nmhtv58": {
+    "city": "Atyrau",
+    "lat": 47.1048,
+    "lng": 51.88427,
+    "founded": 1950,
+    "wikidata_id": "Q4072315",
+    "domain": "atyrau.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=atyrau.edu.kz&sz=128"
+  },
+  "05eze5936": {
+    "city": "Andijan",
+    "lat": 40.78206,
+    "lng": 72.34424,
+    "founded": 1964,
+    "wikidata_id": "Q25532246",
+    "domain": "web.andmiedu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=web.andmiedu.uz&sz=128"
+  },
+  "0033gxm08": {
+    "city": "Oral",
+    "lat": 51.23333,
+    "lng": 51.36667,
+    "founded": 1937,
+    "wikidata_id": "Q4186453",
+    "domain": "wksu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=wksu.kz&sz=128"
+  },
+  "02xbhbx68": {
+    "city": "Ust-Kamenogorsk",
+    "lat": 49.97143,
+    "lng": 82.60586,
+    "founded": 1958,
+    "wikidata_id": "Q4126492",
+    "domain": "ektu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ektu.kz&sz=128"
+  },
+  "0053vmf39": {
+    "city": "Astana",
+    "lat": 51.1801,
+    "lng": 71.44598,
+    "founded": 2018,
+    "wikidata_id": "",
+    "domain": "aiu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=aiu.edu.kz&sz=128"
+  },
+  "045qcpw44": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1991,
+    "wikidata_id": "Q30294833",
+    "domain": "tkti.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tkti.uz&sz=128"
+  },
+  "05czq7m38": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": null,
+    "wikidata_id": "",
+    "domain": "cu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=cu.edu.kz&sz=128"
+  },
+  "00vj0q898": {
+    "city": "Ust-Kamenogorsk",
+    "lat": 49.97143,
+    "lng": 82.60586,
+    "founded": 1952,
+    "wikidata_id": "Q4126490",
+    "domain": "vku.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=vku.edu.kz&sz=128"
+  },
+  "00cae8n39": {
+    "city": "Aktau",
+    "lat": 43.64806,
+    "lng": 51.17222,
+    "founded": 1976,
+    "wikidata_id": "Q12532200",
+    "domain": "yu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=yu.edu.kz&sz=128"
+  },
+  "01bmg2a15": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1918,
+    "wikidata_id": "Q3162985",
+    "domain": "tdtu.uz",
+    "students": 12000,
+    "faculty": 1000,
+    "logo": "https://www.google.com/s2/favicons?domain=tdtu.uz&sz=128"
+  },
+  "00bad4666": {
+    "city": "Andijan",
+    "lat": 40.78206,
+    "lng": 72.34424,
+    "founded": 1939,
+    "wikidata_id": "Q19818745",
+    "domain": "adu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=adu.uz&sz=128"
+  },
+  "01gtvs751": {
+    "city": "Turkestan",
+    "lat": 43.29733,
+    "lng": 68.25175,
+    "founded": 1993,
+    "wikidata_id": "Q401546",
+    "domain": "ayu.edu.kz",
+    "faculty": 922,
+    "logo": "https://www.google.com/s2/favicons?domain=ayu.edu.kz&sz=128"
+  },
+  "01f15r266": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 2014,
+    "wikidata_id": "Q18351500",
+    "domain": "inha.uz",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Signature-IUT.png",
+    "students": 700
+  },
+  "00k8k8t47": {
+    "city": "Namangan",
+    "lat": 40.9983,
+    "lng": 71.67257,
+    "founded": 1942,
+    "wikidata_id": "Q32393",
+    "domain": "namdu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=namdu.uz&sz=128"
+  },
+  "00phht511": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1991,
+    "wikidata_id": "Q7687220",
+    "domain": "taqu.uz",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Yangi%20logotip.png"
+  },
+  "04xy7xh64": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1995,
+    "wikidata_id": "Q4059229",
+    "domain": "caa.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=caa.edu.kz&sz=128"
+  },
+  "00eq8hh49": {
+    "city": "Karaganda",
+    "lat": 49.80187,
+    "lng": 73.10211,
+    "founded": 1972,
+    "wikidata_id": "Q920456",
+    "domain": "buketov.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=buketov.edu.kz&sz=128"
+  },
+  "051jm0x83": {
+    "city": "Jalal-Abad",
+    "lat": 40.93333,
+    "lng": 73.0,
+    "founded": 1993,
+    "wikidata_id": "Q20625738",
+    "domain": "jasu.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=jasu.kg&sz=128"
+  },
+  "02bvvhn54": {
+    "city": "Almaty",
+    "lat": 43.25249,
+    "lng": 76.9115,
+    "founded": 1928,
+    "wikidata_id": "Q1734795",
+    "domain": "kaznpu.kz",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/%D2%9A%D0%B0%D0%B7%D2%B0%D0%9F%D0%A3%20.jpg",
+    "faculty": 1354
+  },
+  "018mf9d35": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1931,
+    "wikidata_id": "Q23498032",
+    "domain": "tfi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tfi.uz&sz=128"
+  },
+  "00xkg1h94": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1999,
+    "wikidata_id": "",
+    "domain": "iiau.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=iiau.uz&sz=128"
+  },
+  "024etxn40": {
+    "city": "Astana",
+    "lat": 51.1801,
+    "lng": 71.44598,
+    "founded": 1957,
+    "wikidata_id": "Q4208086",
+    "domain": "kazatu.kz",
+    "students": 10000,
+    "logo": "https://www.google.com/s2/favicons?domain=kazatu.kz&sz=128"
+  },
+  "03kj11b67": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1996,
+    "wikidata_id": "Q4811129",
+    "domain": "alatoo.edu.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=alatoo.edu.kg&sz=128"
+  },
+  "05jra0838": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1955,
+    "wikidata_id": "Q30294491",
+    "domain": "kaznai.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=kaznai.kz&sz=128"
+  },
+  "05987a729": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1955,
+    "wikidata_id": "Q1348615",
+    "domain": "tuit.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tuit.uz&sz=128"
+  },
+  "05xzaq362": {
+    "city": "Shymkent",
+    "lat": 42.3,
+    "lng": 69.6,
+    "founded": null,
+    "wikidata_id": "Q4533962",
+    "domain": "ukgu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ukgu.kz&sz=128"
+  },
+  "02tvdnz86": {
+    "city": "Taraz",
+    "lat": 42.9,
+    "lng": 71.36667,
+    "founded": 2020,
+    "wikidata_id": "",
+    "domain": "dulaty.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=dulaty.kz&sz=128"
+  },
+  "052q3p191": {
+    "city": "Semey",
+    "lat": 50.42064,
+    "lng": 80.25025,
+    "founded": 1995,
+    "wikidata_id": "",
+    "domain": "shakarim.university",
+    "logo": "https://www.google.com/s2/favicons?domain=shakarim.university&sz=128"
+  },
+  "017wmdt28": {
+    "city": "Pavlodar",
+    "lat": 52.27601,
+    "lng": 76.96881,
+    "founded": 1960,
+    "wikidata_id": "Q2324530",
+    "domain": "tou.edu.kz",
+    "faculty": 530,
+    "logo": "https://www.google.com/s2/favicons?domain=tou.edu.kz&sz=128"
+  },
+  "03zjy9626": {
+    "city": "Jizzakh",
+    "lat": 40.12341,
+    "lng": 67.82842,
+    "founded": 1977,
+    "wikidata_id": "Q30294778",
+    "domain": "jizpi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=jizpi.uz&sz=128"
+  },
+  "04xc7z697": {
+    "city": "Navoiy",
+    "lat": 40.08444,
+    "lng": 65.37917,
+    "founded": null,
+    "wikidata_id": "Q30294789",
+    "domain": ""
+  },
+  "04730q569": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1993,
+    "wikidata_id": "Q6054169",
+    "domain": "iuk.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=iuk.kg&sz=128"
+  },
+  "04vvwcn96": {
+    "city": "Fergana",
+    "lat": 40.38421,
+    "lng": 71.78432,
+    "founded": 2025,
+    "wikidata_id": "",
+    "domain": "fstu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=fstu.uz&sz=128"
+  },
+  "02cbftw37": {
+    "city": "Karaganda",
+    "lat": 49.80187,
+    "lng": 73.10211,
+    "founded": 1966,
+    "wikidata_id": "Q939175",
+    "domain": "keu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=keu.kz&sz=128"
+  },
+  "00jxr5c40": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1931,
+    "wikidata_id": "Q1822284",
+    "domain": "tstu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tstu.uz&sz=128"
+  },
+  "0417k2898": {
+    "city": "Pavlodar",
+    "lat": 52.28333,
+    "lng": 76.96667,
+    "founded": 1991,
+    "wikidata_id": "Q16250079",
+    "domain": "ineu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ineu.kz&sz=128"
+  },
+  "0190ze463": {
+    "city": "Fergana",
+    "lat": 40.38421,
+    "lng": 71.78432,
+    "founded": 1930,
+    "wikidata_id": "Q16711550",
+    "domain": "fdu.uz",
+    "students": 10585,
+    "logo": "https://www.google.com/s2/favicons?domain=fdu.uz&sz=128"
+  },
+  "00fds2k14": {
+    "city": "Fergana",
+    "lat": 40.38421,
+    "lng": 71.78432,
+    "founded": 1967,
+    "wikidata_id": "Q30294776",
+    "domain": "ferpi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=ferpi.uz&sz=128"
+  },
+  "059w0gb06": {
+    "city": "Nukus",
+    "lat": 42.45306,
+    "lng": 59.61028,
+    "founded": 1976,
+    "wikidata_id": "",
+    "domain": "karsu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=karsu.uz&sz=128"
+  },
+  "05eq5hr59": {
+    "city": "Taldıqorğan",
+    "lat": 45.01556,
+    "lng": 78.37389,
+    "founded": 1972,
+    "wikidata_id": "Q13415076",
+    "domain": "zhetysu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=zhetysu.edu.kz&sz=128"
+  },
+  "045mxyc94": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1992,
+    "wikidata_id": "Q4465695",
+    "domain": "turan-edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=turan-edu.kz&sz=128"
+  },
+  "0350qvj56": {
+    "city": "Qarshi",
+    "lat": 38.86056,
+    "lng": 65.78905,
+    "founded": 1945,
+    "wikidata_id": "Q20536381",
+    "domain": "qarshidu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=qarshidu.uz&sz=128"
+  },
+  "05416zy49": {
+    "city": "Termez",
+    "lat": 37.22417,
+    "lng": 67.27833,
+    "founded": 1954,
+    "wikidata_id": "Q25521053",
+    "domain": "tersu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tersu.uz&sz=128"
+  },
+  "01y7t5s25": {
+    "city": "Samarkand",
+    "lat": 39.65417,
+    "lng": 66.95972,
+    "founded": 1966,
+    "wikidata_id": "Q30294794",
+    "domain": "samgasi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=samgasi.uz&sz=128"
+  },
+  "03x368n87": {
+    "city": "Karaganda",
+    "lat": 49.80187,
+    "lng": 73.10211,
+    "founded": 1953,
+    "wikidata_id": "Q4213691",
+    "domain": "kstu.kz",
+    "students": 12000,
+    "logo": "https://www.google.com/s2/favicons?domain=kstu.kz&sz=128"
+  },
+  "043dtk166": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1992,
+    "wikidata_id": "Q3551706",
+    "domain": "uwed.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=uwed.uz&sz=128"
+  },
+  "01kt71615": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1932,
+    "wikidata_id": "Q25522068",
+    "domain": "titli.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=titli.uz&sz=128"
+  },
+  "03tqe1x88": {
+    "city": "Andijan",
+    "lat": 40.78206,
+    "lng": 72.34424,
+    "founded": 1964,
+    "wikidata_id": "Q30294772",
+    "domain": "andqxi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=andqxi.uz&sz=128"
+  },
+  "00zgt9663": {
+    "city": "Semey",
+    "lat": 50.42675,
+    "lng": 80.26669,
+    "founded": 1998,
+    "wikidata_id": "Q121743262",
+    "domain": "abu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=abu.edu.kz&sz=128"
+  },
+  "00megt644": {
+    "city": "Namangan",
+    "lat": 40.9983,
+    "lng": 71.67257,
+    "founded": 1991,
+    "wikidata_id": "Q30294788",
+    "domain": ""
+  },
+  "01mk88r89": {
+    "city": "Jizzakh",
+    "lat": 40.12341,
+    "lng": 67.82842,
+    "founded": 2019,
+    "wikidata_id": "Q72342707",
+    "domain": "jbnuu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=jbnuu.uz&sz=128"
+  },
+  "03h8f2y52": {
+    "city": "Oral",
+    "lat": 51.23333,
+    "lng": 51.36667,
+    "founded": 1963,
+    "wikidata_id": "",
+    "domain": "wkau.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=wkau.edu.kz&sz=128"
+  },
+  "01c1kpg39": {
+    "city": "Dushanbe",
+    "lat": 38.53575,
+    "lng": 68.77905,
+    "founded": 1956,
+    "wikidata_id": "",
+    "domain": "web.ttu.tj",
+    "logo": "https://www.google.com/s2/favicons?domain=web.ttu.tj&sz=128"
+  },
+  "05k4xnj24": {
+    "city": "Bukhara",
+    "lat": 39.77472,
+    "lng": 64.42861,
+    "founded": 1992,
+    "wikidata_id": "Q20536168",
+    "domain": "buxdu.uz",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Loguz%20buxdu.png"
+  },
+  "02ar8gr68": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1925,
+    "wikidata_id": "Q1964642",
+    "domain": "knu.kg",
+    "students": 22000,
+    "logo": "https://www.google.com/s2/favicons?domain=knu.kg&sz=128"
+  },
+  "01x2s7885": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 2013,
+    "wikidata_id": "Q7687227",
+    "domain": "tsul.uz",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/TSUL.png"
+  },
+  "0362r6n51": {
+    "city": "Kokand",
+    "lat": 40.52861,
+    "lng": 70.9425,
+    "founded": 1931,
+    "wikidata_id": "Q30294787",
+    "domain": "kspi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=kspi.uz&sz=128"
+  },
+  "02z81jf86": {
+    "city": "Kostanay",
+    "lat": 53.21435,
+    "lng": 63.62463,
+    "founded": 2020,
+    "wikidata_id": "",
+    "domain": "ksu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ksu.edu.kz&sz=128"
+  },
+  "05ap1tw43": {
+    "city": "Jizzakh",
+    "lat": 40.13351,
+    "lng": 67.82956,
+    "founded": 1974,
+    "wikidata_id": "Q30294781",
+    "domain": "jdpu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=jdpu.uz&sz=128"
+  },
+  "0404f9j94": {
+    "city": "Guliston",
+    "lat": 40.49536,
+    "lng": 68.77542,
+    "founded": 1966,
+    "wikidata_id": "Q12822800",
+    "domain": "guldu.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=guldu.uz&sz=128"
+  },
+  "024j7nb58": {
+    "city": "Pavlodar",
+    "lat": 52.28333,
+    "lng": 76.96667,
+    "founded": 1962,
+    "wikidata_id": "Q30294691",
+    "domain": "pspu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=pspu.kz&sz=128"
+  },
+  "0352wb750": {
+    "city": "Petropavl",
+    "lat": 54.86667,
+    "lng": 69.15,
+    "founded": 1937,
+    "wikidata_id": "Q7055764",
+    "domain": "ku.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ku.edu.kz&sz=128"
+  },
+  "00kc94n51": {
+    "city": "Almaty",
+    "lat": 43.25249,
+    "lng": 76.9115,
+    "founded": 1944,
+    "wikidata_id": "Q13417870",
+    "domain": "qyzpu.edu.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=qyzpu.edu.kz&sz=128"
+  },
+  "01b54nd92": {
+    "city": "Nukus",
+    "lat": 42.45306,
+    "lng": 59.61028,
+    "founded": 1934,
+    "wikidata_id": "Q12828800",
+    "domain": "ndpi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=ndpi.uz&sz=128"
+  },
+  "03d53xe41": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1918,
+    "wikidata_id": "Q30294825",
+    "domain": "tsuos.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=tsuos.uz&sz=128"
+  },
+  "0449rh157": {
+    "city": "Osh",
+    "lat": 40.52828,
+    "lng": 72.7985,
+    "founded": 1939,
+    "wikidata_id": "Q4810736",
+    "domain": "oshsu.kg",
+    "students": 28000,
+    "logo": "https://www.google.com/s2/favicons?domain=oshsu.kg&sz=128"
+  },
+  "017x26m02": {
+    "city": "Tashkent",
+    "lat": 41.26465,
+    "lng": 69.21627,
+    "founded": 1992,
+    "wikidata_id": "Q4469711",
+    "domain": "uzswlu.uz",
+    "students": 30000,
+    "logo": "https://www.google.com/s2/favicons?domain=uzswlu.uz&sz=128"
+  },
+  "02q35ve03": {
+    "city": "Almaty",
+    "lat": 43.25,
+    "lng": 76.91667,
+    "founded": 1941,
+    "wikidata_id": "Q3739702",
+    "domain": "ablaikhan.kz",
+    "logo": "https://www.google.com/s2/favicons?domain=ablaikhan.kz&sz=128"
+  },
+  "02vw4rj70": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1933,
+    "wikidata_id": "Q16976056",
+    "domain": "knau.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=knau.kg&sz=128"
+  },
+  "0483fxt86": {
+    "city": "Samarkand",
+    "lat": 39.65417,
+    "lng": 66.95972,
+    "founded": 1994,
+    "wikidata_id": "Q30294795",
+    "domain": "samdchti.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=samdchti.uz&sz=128"
+  },
+  "009vyzb24": {
+    "city": "Osh",
+    "lat": 40.52828,
+    "lng": 72.7985,
+    "founded": 1963,
+    "wikidata_id": "Q30294736",
+    "domain": "oshtu.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=oshtu.kg&sz=128"
+  },
+  "04q8yne12": {
+    "city": "Navoiy",
+    "lat": 40.08444,
+    "lng": 65.37917,
+    "founded": 1992,
+    "wikidata_id": "Q30294790",
+    "domain": "nspi.uz",
+    "logo": "https://www.google.com/s2/favicons?domain=nspi.uz&sz=128"
+  },
+  "010vxxa64": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1970,
+    "wikidata_id": "Q20626551",
+    "domain": "arabaev.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=arabaev.kg&sz=128"
+  },
+  "00379n634": {
+    "city": "Bishkek",
+    "lat": 42.87,
+    "lng": 74.59,
+    "founded": 1954,
+    "wikidata_id": "Q2324554",
+    "domain": "ksucta.kg",
+    "logo": "https://www.google.com/s2/favicons?domain=ksucta.kg&sz=128"
+  }
+}
