@@ -135,6 +135,16 @@ formulalarni amalda tekshirish. Natijalar ochiq, biroq rasmiy reyting sifatida
 qaralmaydi. Nizom hali Boshqaruv kengashi tomonidan tasdiqlanmagan.
 Universitet kabineti (da'vo va tasdiqlash) ishlab chiqilmoqda.
 
+## Litsenziya
+
+- **Kod** (`catrank/`, `scripts/`, `tests/`, `web/src/`, `web/scripts/`) — MIT,
+  [`LICENSE`](LICENSE) ga qarang.
+- **Ma'lumotlar** (`web/public/data/`, `web/public/reports/`, `data/`) —
+  Creative Commons Attribution 4.0 (CC BY 4.0). Foydalanganda manba sifatida
+  «CA-IT Rank ochiq manba indeksi» ko'rsatiladi.
+- Uchinchi tomon manbalari o'z litsenziyalari ostida qoladi; ro'yxati
+  [`data/registers_manifest.json`](data/registers_manifest.json) da.
+
 ---
 
 ## In brief (English)
@@ -153,4 +163,4 @@ Monte Carlo simulation and published as a 95 % confidence interval. The
 university operating the ranking does not appear in the table.
 
 Methodology (Uzbek): [`docs/nizom_yakuniy.md`](docs/nizom_yakuniy.md).
-Data licence: CC BY 4.0.
+Code licence: MIT. Data licence: CC BY 4.0.
